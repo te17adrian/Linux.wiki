@@ -9,11 +9,11 @@ Internet Protocol version 4 32 bitar med 4 294 967 296 unika adresser
 Internet Protocol version 6 128bitar med 340,3 sextiljoner unika adreser
 
 ## MySQL 
-
+Port 3306
 Databashanterare
 
 ## ssh
-
+Port 22
 Secure Shell är ett protokoll som låter användaren säkert ansluta sig till andra datorer
 
 ## UDP
@@ -21,7 +21,7 @@ Secure Shell är ett protokoll som låter användaren säkert ansluta sig till a
 User Datagram Protocol ett protokoll som är förbindelselöst sätt att skicka data.
 
 ## DNS
-
+Port 43
 Domännamnssystemet ett sätt att förenkla webbadresser.
 
 ## Portar 
