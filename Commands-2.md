@@ -1,5 +1,5 @@
 ## http/https 
-
+Port 80 och 443
 Hypertext Transfer Protocol och Hypertext Transfer Protocol Secure är ett kommunikationsprotokoll
 
 ## tcp/ip ipv4/ipv6
